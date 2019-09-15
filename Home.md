@@ -21,11 +21,11 @@ Integer division words are provided:
 ```
 INT FLOOR and CEIL convert float to int. INT rounds toward zero, FLOOR rounds down, and CEIL rounds up.
 ```
-4.5 INT .      --> 4
-4.5 FLOOR .    --> 4
-4.5 CEIL .     --> 5
+ 4.5 INT .     --> 4
 -4.5 INT .     --> -4
+ 4.5 FLOOR .   --> 4
 -4.5 FLOOR .   --> -5
+ 4.5 CEIL .    --> 5
 -4.5 CEIL .    --> -4
 ```
 
