@@ -1,8 +1,8 @@
-I suggest adding the following two sectons at the end of the Numbers and Strings sections, respectively. I tried to keep it terse, I like terse documentation. :)
+I suggest adding the following two sectons at the ends of the Numbers and Strings sections, respectively. 
 
 ## Numbers
 
-The four basic arithmetic operations are under the usual names, + - * / . These work on integer and floating point numbers, automatically typecasting as needed. / always produces a floating-point result. Other words do integer division:
+The four basic arithmetic operations have the usual names, + - * / . These work on integer and floating point numbers, automatically typecasting as needed. / always produces a floating-point result. Other words do integer division:
 ```
 17 3 I/ .       --> 5
 17 3 MOD .      --> 2
@@ -26,7 +26,7 @@ INT FLOOR and CEIL convert float to int. INT rounds toward zero, FLOOR rounds do
 ```
 Pygmy Forth will operate on integers of any length, so there is no need for double-precision integer words.
 ```
-2 90 POW .      --> 1237940039285380274899124224
+2 90 POW .  --> 1237940039285380274899124224
 ```
 
 ## Strings
