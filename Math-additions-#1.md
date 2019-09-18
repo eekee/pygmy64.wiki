@@ -1,5 +1,7 @@
 I suggest adding the following two sectons at the ends of the Numbers and Strings sections, respectively. 
 
+I've intentionally omitted describing how the integer division words behave with floating-point inputs because it seems complex and outside my field of experience.
+
 ## Numbers
 
 The four basic arithmetic operations have the usual names, + - * / . These work on integer and floating point numbers, automatically typecasting as needed. / always produces a floating-point result. Other words do integer division:
