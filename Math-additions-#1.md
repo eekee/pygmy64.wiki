@@ -33,6 +33,6 @@ Pygmy Forth will operate on integers of any length, so there is no need for doub
 
 INT and FLOAT will also convert strings to numbers. Note: INT will not convert a string and round at the same time, it will raise an error if the string looks like a float.
 ```
-" 42" FLOAT .  --> 42.0
-" 17" INT .    --> 17
+" 42" FLOAT .   --> 42.0
+" 17" INT .     --> 17
 ```
